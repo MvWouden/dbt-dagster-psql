@@ -1,0 +1,24 @@
+
+repos:
+  - repo: local
+    hooks:
+      - id: ruff_format
+        name: Ruff
+        entry: uv run ruff format src
+        language: system
+        pass_filenames: false
+        always_run: true
+
+      - id: ruff_check
+        name: Ruff
+        entry: uv run ruff check --fix src
+        language: system
+        pass_filenames: false
+        always_run: true
+
+      - id: mypy
+        name: mypy
+        entry: uv run mypy src
+        language: system
+        pass_filenames: false
+        always_run: true

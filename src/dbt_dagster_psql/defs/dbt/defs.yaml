@@ -1,0 +1,6 @@
+type: dagster_dbt.DbtProjectComponent
+
+attributes:
+  project:
+    project_dir: '{{ context.project_root }}/src/dbt_dagster_psql/transformations'
+    profiles_dir: "{{ env.DBT_PROFILES_DIR }}"

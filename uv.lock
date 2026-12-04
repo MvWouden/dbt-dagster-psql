@@ -651,6 +651,7 @@ default-groups = ["dev", "postgres"]
 dependencies = [
     { name = "dagster" },
     { name = "dagster-dbt" },
+    { name = "python-dotenv" },
 ]
 
 [package.dev-dependencies]
@@ -676,6 +677,7 @@ snowflake = [
 requires-dist = [
     { name = "dagster", specifier = "==1.13.31" },
     { name = "dagster-dbt", specifier = ">=0.29.31" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
 [package.metadata.requires-dev]
